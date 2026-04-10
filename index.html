@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counter App</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #0f172a;
+      color: white;
+      font-family: Arial;
+    }
+
+    .container {
+      text-align: center;
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 50px;
+      margin: 20px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .inc {
+      background: green;
+      color: white;
+    }
+
+    .dec {
+      background: red;
+      color: white;
+    }
+
+    .reset {
+      background: gray;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Counter App</h2>
+    <h1 id="count">0</h1>
+
+    <button class="inc" onclick="increase()">+</button>
+    <button class="dec" onclick="decrease()">-</button>
+    <button class="reset" onclick="reset()">Reset</button>
+  </div>
+
+  <script>
+    let count = 0;
+
+    function increase() {
+      count++;
+      document.getElementById("count").innerText = count;
+    }
+
+    function decrease() {
+      count--;
+      document.getElementById("count").innerText = count;
+    }
+
+    function reset() {
+      count = 0;
+      document.getElementById("count").innerText = count;
+    }
+  </script>
+
+</body>
